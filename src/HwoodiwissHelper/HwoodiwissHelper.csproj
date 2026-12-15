@@ -36,6 +36,7 @@
     <ContainerRegistry>ghcr.io</ContainerRegistry>
     <ContainerRepository>hwoodiwiss/hwoodiwiss-helper</ContainerRepository>
     <EnableSdkContainerSupport>true</EnableSdkContainerSupport>
+    <ContainerBaseImage>mcr.microsoft.com/dotnet/runtime-deps:11.0-resolute-chiseled</ContainerBaseImage>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(GenerateAotMetadata)' == 'True' ">
     <IlcGenerateMstatFile>true</IlcGenerateMstatFile>
